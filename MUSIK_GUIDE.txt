@@ -1,0 +1,60 @@
+<!-- Ini adalah daftar lagu yang bisa digunakan untuk halaman permintaan maaf -->
+<!-- Anda bisa download file audio dari link di bawah atau membuat musik sendiri -->
+
+DAFTAR SUMBER MUSIK GRATIS UNTUK PERMINTAAN MAAF:
+
+1. YouTube Audio Library (Gratis, No Copyright):
+   - "Epidemic Sound" 
+   - "Happy Go Lucky"
+   - "Funny Music"
+   - Link: https://www.youtube.com/audiolibrary
+
+2. Freesound.org:
+   - Download sound effects lucu
+   - Format: MP3, OGG, WAV
+   - Link: https://freesound.org
+
+3. Pixabay Music (Gratis):
+   - "Sunny Days" - Pikibee
+   - "Uplifting Pop" - Audionautix
+   - Link: https://pixabay.com/music/
+
+4. Bensound (Gratis dengan atribusi):
+   - "Ukulele Happy" 
+   - "Sunny"
+   - Link: https://www.bensound.com/
+
+5. Incompetech (Gratis):
+   - "Happy Go Lucky"
+   - "Comedy Gold"
+   - Link: https://incompetech.com/
+
+CARA MENGGUNAKAN MUSIK:
+
+1. Download file musik dari salah satu sumber di atas
+2. Simpan file dengan nama: "apology-music.mp3" 
+3. Letakkan di folder yang sama dengan file index.html
+4. Edit baris ini di index.html:
+   <source src="data:audio/wav;base64,..." type="audio/wav">
+   
+   Ubah menjadi:
+   <source src="apology-music.mp3" type="audio/mpeg">
+
+ALTERNATIF: MEMBUAT MUSIK DARI TEXT-TO-SPEECH
+
+Gunakan layanan seperti:
+- Google Text-to-Speech API
+- Amazon Polly
+- IBM Watson
+
+Pesan yang bisa di-generate:
+"Maafkan aku, aku benar-benar menyesal. Kamu adalah yang terpenting bagiku. 
+Mari kita mulai lagi dengan lebih baik."
+
+REKOMENDASI MUSIK UNTUK NUANSA:
+- Cute & Funny: Ukulele, Piano yang ceria, Sound effects lucu
+- Romantic: Soft piano, acoustic guitar, string instrument
+- Playful: Upbeat pop, comedy music, quirky sounds
+- Emotional: Soft ballad, ambient music
+
+File ini bisa disesuaikan sesuai preferensi Anda!

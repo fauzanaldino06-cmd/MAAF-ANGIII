@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Maaf</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+            font-family: 'Comic Sans MS', 'Segoe UI', cursive, sans-serif;
+            color: #333;
+        }
+        .page-wrap {
+            text-align: center;
+            padding: 20px;
+        }
+        .title {
+            font-size: 42px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.12);
+        }
+        .subtitle {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        .envelope-scene {
+            position: relative;
+            width: 320px;
+            height: 240px;
+            margin: 0 auto 30px;
+            perspective: 1000px;
+        }
+        .envelope {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transition: transform 0.8s ease;
+        }
+        .envelope.open .flap {
+            transform: rotateX(-180deg);
+        }
+        .envelope.open .front {
+            opacity: 0;
+        }
+        .envelope.open .letter {
+            transform: translateY(-180px);
+            opacity: 1;
+        }
+        .back, .front, .flap {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 18px;
+            box-shadow: 0 18px 50px rgba(0,0,0,0.18);
+        }
+        .back {
+            background: #ffffff;
+            border: 2px solid #ffd7d3;
+            z-index: 0;
+        }
+        .front {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            border: 2px solid #ffb7c5;
+            z-index: 1;
+        }
+        .flap {
+            background: linear-gradient(135deg, #ff6768 0%, #ffb5b8 100%);
+            transform-origin: top center;
+            transform: rotateX(0deg);
+            backface-visibility: hidden;
+            border-radius: 18px;
+            z-index: 2;
+        }
+        .letter {
+            position: absolute;
+            left: 10%;
+            top: 10%;
+            width: 80%;
+            height: 90%;
+            background: #fffef9;
+            border-radius: 14px;
+            padding: 30px 24px;
+            box-shadow: 0 14px 40px rgba(0,0,0,0.12);
+            opacity: 0;
+            transform: translateY(0);
+            transition: transform 0.8s ease, opacity 0.8s ease;
+            text-align: left;
+            z-index: 4;
+            overflow: auto;
+        }
+        .letter p {
+            margin: 0 0 15px;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+        .letter p:last-child {
+            margin-bottom: 0;
+        }
+        .button-row {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn-main, .btn-link {
+            border: none;
+            border-radius: 999px;
+            padding: 14px 26px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            background: #ff4b5c;
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .btn-main:hover, .btn-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrap">
+        <div class="title">Surat Maaf, buat angi</div>
+        <div class="subtitle">Ini surat dari aku, buat kamu rhain.</div>
+        <div class="envelope-scene">
+            <div class="envelope" id="envelope" onclick="openEnvelope()">
+                <div class="back"></div>
+                <div class="letter" id="letter">
+                    <p>Hai angii,</p>
+                    <p>maaf yah rhain, kalo sering ngerepotin kamu.</p>
+                    <p>Maaf juga, kalo sering buat kamu marah.</p>
+                    <p>Jangan bad mood lagi yah, atau bete terus gitu.
+                       Kalo ada masalah, cerita aja ya, janngan di pendem sendiri.
+                       Siapa tau aku bisa bantu
+                    </p>
+                    <div class="signature">MFauzan</div>
+                    <p><strong>💌 Aku</strong></p>
+                </div>
+                <div class="front"></div>
+                <div class="flap"></div>
+            </div>
+        </div>
+        <div class="button-row">
+            <button type="button" class="btn-main" onclick="openEnvelope()">Buka Amplop</button>
+            <a class="btn-link" href="index.html" onclick="event.preventDefault(); history.back();">Kembali</a>
+        </div>
+    </div>
+    <script>
+        function openEnvelope() {
+            const envelope = document.getElementById('envelope');
+            envelope.classList.add('open');
+        }
+    </script>
+</body>
+</html>

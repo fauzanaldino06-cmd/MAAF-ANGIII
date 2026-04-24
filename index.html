@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐰 i'm so soryy rhain pelangi 🐰</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="navbar-title">💕 Maaf yah ngi 💕</div>
+        <div class="navbar-controls">
+            <button class="btn-control" onclick="toggleTheme()">🌙 Mode</button>
+        </div>
+    </div>
+
+    <!-- Page Indicator -->
+    <div class="page-indicator">
+        <span id="pageNumber">Halaman 1 / 2</span>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Halaman 1: Intro -->
+        <div class="page page1 active" id="page1">
+            <div class="intro-content">
+                <div class="title">MAAFIN AKU! yAH NGII 🥺</div>
+                <div class="animals-container">
+                    <span>🐰</span>
+                    <span>🐼</span>
+                    <span>🦆</span>
+                    <span>😺</span>
+                </div>
+                <div class="subtitle">jangan marah sama bad mood lagi yah rhain P...</div>
+                <button class="btn-main" onclick="window.location.href='surat.html'">Lanjut Cerita 👉</button>
+            </div>
+        </div>
+
+        <!-- Halaman 2: Video & Suasana Maaf -->
+        <div class="page page2" id="page2">
+            <div class="music-player video-player">
+                <h2>🎥 Masukkan Link Videonya 🎥</h2>
+                <p>Tempelkan link YouTube atau MP4, lalu klik tampilkan video.</p>
+                <input type="text" id="videoUrl" placeholder="Contoh: https://youtu.be/abc123 atau https://example.com/video.mp4">
+                <button class="btn-interactive" onclick="loadVideo()">▶️ Tampilkan Video</button>
+                <div class="video-preview" id="videoPreview">Masukkan link video di atas lalu klik tombol tampilkan.</div>
+                <div class="weather-buttons">
+                    <button class="btn-interactive" onclick="makeRain()">🌧️ Murubuy</button>
+                    <button class="btn-interactive" onclick="makeRainbow()">🌈 Katumbiri</button>
+                    <button class="btn-interactive" onclick="openGift()">🎁 Hadiah</button>
+                </div>
+                <p style="font-size: 14px; color: #999; margin-top: 20px;">🎬 Video lebih seru dari suara - langsung tampil di sini.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigasi Footer -->
+    <div class="nav-footer">
+        <button class="nav-btn" id="prevBtn" onclick="goToPreviousPage()">⬅️ Sebelumnya</button>
+        <button class="nav-btn" id="nextBtn" onclick="goToNextPage()">Selanjutnya ➡️</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
